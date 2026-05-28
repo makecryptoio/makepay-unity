@@ -1,0 +1,38 @@
+{
+  "name": "io.makepay.unity",
+  "version": "0.1.0",
+  "displayName": "MakePay Unity",
+  "description": "Unity helpers for MakePay checkout flows, deep-link returns, and game backend checkout handoffs.",
+  "unity": "2021.3",
+  "license": "MIT",
+  "documentationUrl": "https://github.com/makecryptoio/makepay-unity#readme",
+  "changelogUrl": "https://github.com/makecryptoio/makepay-unity/blob/main/CHANGELOG.md",
+  "licensesUrl": "https://github.com/makecryptoio/makepay-unity/blob/main/LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/makecryptoio/makepay-unity.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "keywords": [
+    "makepay",
+    "payments",
+    "checkout",
+    "crypto",
+    "games",
+    "webhooks"
+  ],
+  "author": {
+    "name": "MakePay",
+    "email": "info@makepay.io",
+    "url": "https://makepay.io"
+  },
+  "samples": [
+    {
+      "displayName": "Checkout Button",
+      "description": "A minimal MonoBehaviour that asks a game backend for a MakePay checkout URL and opens it.",
+      "path": "Samples~/CheckoutButton"
+    }
+  ]
+}
